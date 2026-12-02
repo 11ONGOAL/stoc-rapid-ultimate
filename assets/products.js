@@ -1811,4 +1811,16 @@ window.PRODUCTS = [
     "image": "assets/images/suport-auto-multifunctional-2-in-1-pentru-telefon-1.png",
     "featured": false
   },
+    {
+    "id": 135,
+    "slug": "balsam-multifunctional-pentru-masaj-si-ingrijirea-pielii",
+    "name": "Balsam Multifuncțional pentru Masaj și Îngrijirea Pielii",
+    "description": "Miracle Balm este un balsam cosmetic multifuncțional pentru îngrijirea pielii și masaj corporal.",
+    "price": "8 Lei",
+    "stock": "500 Buc.",
+    "video": "",
+    "category": "Beauty",
+    "image": "assets/images/balsam-multifunctional-pentru-masaj-si-ingrijirea-pielii-1.png",
+    "featured": false
+  },
 ];
