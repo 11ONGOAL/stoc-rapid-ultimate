@@ -1823,7 +1823,7 @@ window.PRODUCTS = [
     "image": "assets/images/suport-auto-multifunctional-2-in-1-pentru-telefon-1.png",
     "featured": false
   },
-    
+    {
     "id": 136,
     "slug": "sapun-antifungic-cu-ulei-de-arbore-de-ceai",
     "name": "Săpun Antifungic cu Ulei de Arbore de Ceai",
