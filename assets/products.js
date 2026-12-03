@@ -659,18 +659,6 @@ window.PRODUCTS = [
     "image": "assets/images/sampon-colorant-eelhoe-1.png",
     "featured": false
   },
-       {
-    "id": 129,
-    "slug": "Kit_pentru_Modelare_Dentara",
-    "name": "Fațete Dentare",
-    "description": "Kitul Snap-On Smile pentru modelare dentară este un set de accesorii conceput pentru realizarea și adaptarea unor forme dentare cu scop estetic.",
-    "price": "10 Lei",
-    "stock": "0 Buc.",
-    "video": "",
-    "category": "Beauty",
-    "image": "assets/images/Mulaj dentar (2).png",
-    "featured": false
-  },
          {
     "id": 61,
     "slug": "set-filetare-2buc",
@@ -1857,6 +1845,18 @@ window.PRODUCTS = [
     "video": "",
     "category": "Casă și grădină",
     "image": "assets/images/set-10-pliculete-repelente-pentru-saltele-si-textile-3.png",
+    "featured": false
+  },
+    {
+    "id": 129,
+    "slug": "Kit_pentru_Modelare_Dentara",
+    "name": "Fațete Dentare",
+    "description": "Kitul Snap-On Smile pentru modelare dentară este un set de accesorii conceput pentru realizarea și adaptarea unor forme dentare cu scop estetic.",
+    "price": "10 Lei",
+    "stock": "0 Buc.",
+    "video": "",
+    "category": "Beauty",
+    "image": "assets/images/Mulaj dentar (2).png",
     "featured": false
   },
 ];
