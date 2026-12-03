@@ -1847,4 +1847,16 @@ window.PRODUCTS = [
     "image": "assets/images/set-30-tablete-repelente-pentru-insecte-formula-pe-baza-de-plante-1.png",
     "featured": false
   },
+    {
+    "id": 138,
+    "slug": "set-10-pliculete-repelente-pentru-saltele-si-textile",
+    "name": "Set 10 Pliculețe Repelente pentru Saltele și Textile",
+    "description": "Setul de 10 pliculețe Natural Mite Killer EELHOE este un produs destinat utilizării în spațiile interioare, conceput pentru amplasarea în zonele textile ale locuinței.",
+    "price": "0 Lei",
+    "stock": "0 Buc.",
+    "video": "",
+    "category": "Casă și grădină",
+    "image": "assets/images/set-10-pliculete-repelente-pentru-saltele-si-textile-3.png",
+    "featured": false
+  },
 ];
