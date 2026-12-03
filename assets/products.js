@@ -1824,7 +1824,7 @@ window.PRODUCTS = [
     "featured": false
   },
     
-    "id": 135,
+    "id": 136,
     "slug": "sapun-antifungic-cu-ulei-de-arbore-de-ceai",
     "name": "Săpun Antifungic cu Ulei de Arbore de Ceai",
     "description": "Săpunul antifungic MIAOFUTONG cu Tea Tree Oil este un produs destinat igienei și îngrijirii pielii.",
