@@ -665,7 +665,7 @@ window.PRODUCTS = [
     "name": "Fațete Dentare",
     "description": "Kitul Snap-On Smile pentru modelare dentară este un set de accesorii conceput pentru realizarea și adaptarea unor forme dentare cu scop estetic.",
     "price": "10 Lei",
-    "stock": "600 Buc.",
+    "stock": "0 Buc.",
     "video": "",
     "category": "Beauty",
     "image": "assets/images/Mulaj dentar (2).png",
