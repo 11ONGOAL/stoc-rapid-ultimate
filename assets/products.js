@@ -1823,4 +1823,16 @@ window.PRODUCTS = [
     "image": "assets/images/suport-auto-multifunctional-2-in-1-pentru-telefon-1.png",
     "featured": false
   },
+    
+    "id": 135,
+    "slug": "sapun-antifungic-cu-ulei-de-arbore-de-ceai",
+    "name": "Săpun Antifungic cu Ulei de Arbore de Ceai",
+    "description": "Săpunul antifungic MIAOFUTONG cu Tea Tree Oil este un produs destinat igienei și îngrijirii pielii.",
+    "price": "0 Lei",
+    "stock": "0 Buc.",
+    "video": "",
+    "category": "Beauty",
+    "image": "assets/images/sapun-antifungic-cu-ulei-de-arbore-de-ceai-4.png",
+    "featured": false
+  },
 ];
