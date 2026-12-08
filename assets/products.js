@@ -1344,18 +1344,6 @@ window.PRODUCTS = [
     "featured": true
   },
   {
-    "id": 23,
-    "slug": "spray-pentru-vergeturi",
-    "name": "Spray pentru vergeturi",
-    "description": "Îngrijire intensivă pentru estomparea vergeturilor, fermitate & regenerarea pielii",
-    "price": "8 Lei",
-    "stock": "500",
-    "video": "https://i.imgur.com/0DKoj4J",
-    "category": "Beauty",
-    "image": "assets/images/spray-pentru-vergeturi.jpg",
-    "featured": true
-  },
-  {
     "id": 24,
     "slug": "adeziv-pentru-repararea-anvelopelor",
     "name": "Adeziv pentru repararea anvelopelor",
@@ -1858,5 +1846,17 @@ window.PRODUCTS = [
     "category": "Beauty",
     "image": "assets/images/Mulaj dentar (2).png",
     "featured": false
+  },
+     {
+    "id": 23,
+    "slug": "spray-pentru-vergeturi",
+    "name": "Spray pentru vergeturi",
+    "description": "Îngrijire intensivă pentru estomparea vergeturilor, fermitate & regenerarea pielii",
+    "price": "8 Lei",
+    "stock": "0",
+    "video": "https://i.imgur.com/0DKoj4J",
+    "category": "Beauty",
+    "image": "assets/images/spray-pentru-vergeturi.jpg",
+    "featured": true
   },
 ];
