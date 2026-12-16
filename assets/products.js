@@ -236,7 +236,7 @@ window.PRODUCTS = [
     "stock": "1000 Buc.",
     "video": "",
     "category": "Auto",
-    "image": "assets/images/husa-de-protectie-pentru-parbriz-auto-2.png",
+    "image": "assets/images/Protectie parbriz (3).png",
     "featured": false
   },
   {
