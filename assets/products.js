@@ -62,13 +62,13 @@ window.PRODUCTS = [
   {
     "id": 127,
     "slug": "set-6-lavete-curatare-microfibra-extra-groasa",
-    "name": "Set 6 Lavete de Curățare din Microfibră Extra Groasă",
-    "description": "Set de 6 lavete gri, din microfibră extra groasă, absorbante și reutilizabile, pentru curățare uscată și umedă.",
+    "name": "Lavete de Curățare din Microfibră Extra Groasă",
+    "description": "Lavete gri, din microfibră extra groasă, absorbante și reutilizabile, pentru curățare uscată și umedă.",
     "price": "12 Lei",
     "stock": "2000 Buc.",
     "video": "",
     "category": "Casă și grădină",
-    "image": "assets/images/set-6-lavete-curatare-microfibra-extra-groasa-1.png",
+    "image": "assets/images/Lavete  (5)(1).webp",
     "featured": false
   },
   {
