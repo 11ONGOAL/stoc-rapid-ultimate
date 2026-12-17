@@ -80,7 +80,7 @@ window.PRODUCTS = [
     "stock": "1000 Buc.",
     "video": "",
     "category": "Gadgeturi și accesorii",
-    "image": "assets/images/set-2-ciorapi-compresivi-medicali-femei-bej-1.png",
+    "image": "assets/images/Ciorapi compresivi (1).png",
     "featured": false
   },
     {
