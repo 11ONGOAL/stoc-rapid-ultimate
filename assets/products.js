@@ -1859,4 +1859,16 @@ window.PRODUCTS = [
     "image": "assets/images/spray-pentru-vergeturi.jpg",
     "featured": true
   },
+     {
+    "id": 136,
+    "slug": "disc-cupru-bol-apa-caini-actualizat",
+    "name": "Disc din Cupru 99,9% pentru Bolul de Apă al Câinilor",
+    "description": "Discul din cupru pentru purificarea apei câinilor este un accesoriu destinat utilizării în recipientele de apă ale animalelor de companie.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Animale",
+    "image": "assets/images/Disc cupru (1).webp",
+    "featured": true
+  },
 ];
