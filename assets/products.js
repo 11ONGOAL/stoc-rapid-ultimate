@@ -1871,4 +1871,16 @@ window.PRODUCTS = [
     "image": "assets/images/Disc cupru (1).webp",
     "featured": true
   },
+     {
+    "id": 137,
+    "slug": "perna-cervicala-auto-ergonomica-actualizat",
+    "name": "Pernă Cervicală Auto Ergonomică cu Spumă cu Memorie ",
+    "description": "Accesoriu auto conceput pentru susținerea capului și a zonei cervicale, oferind confort suplimentar în timpul călătoriilor.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Auto",
+    "image": "assets/images/perna-cervicala-auto-1.webp",
+    "featured": true
+  },
 ];
