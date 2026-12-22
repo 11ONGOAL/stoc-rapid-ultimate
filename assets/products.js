@@ -1895,4 +1895,16 @@ window.PRODUCTS = [
     "image": "assets/images/cleme-prindere-cearsaf-1.webp",
     "featured": true
   },
+     {
+    "id": 139,
+    "slug": "dispozitiv-ergonomic-3-in-1-pentru-spate-actualizat",
+    "name": "Dispozitiv Ergonomic 3 în 1 pentru Spate",
+    "description": "Accesoriu ergonomic destinat susținerii zonei lombare, exercițiilor de întindere a spatelui și relaxării musculare.",
+    "price": "0 Lei",
+    "stock": "0",
+    "video": "",
+    "category": "Gadgeturi și accesorii",
+    "image": "assets/images/dispozitiv-ergonomic-spate-2.webp",
+    "featured": true
+  },
 ];
